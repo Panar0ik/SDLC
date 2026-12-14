@@ -632,4 +632,26 @@ Backend реализуется в виде модульного монолита
 - `REQ-USE-NNN` — требования удобства использования SRS.
 - `SYS-FUNC-NNN` / `SYS-NFR-NNN` — системные требования в документе SDD.
 
+**Модели поведения (UML):**
+- Диаграмма прецедентов (Use Case): [PDF](UMLpictures/use-case-diagram.pdf)
+
+**Архитектурные и структурные модели (UML):**
+- Диаграмма классов (Class Diagram): [PDF](UMLpictures/class-diagram.pdf)
+- Диаграмма компонентов (Component Diagram): [PDF](UMLpictures/components-diagram.pdf)
+- Диаграмма развёртывания (Deployment Diagram): [PDF](UMLpictures/deploy-diagram.pdf)
+
+<details>
+<summary>Предпросмотр структурных диаграмм</summary>
+
+#### Диаграмма классов
+![Диаграмма классов ChessOpenings](UMLpictures/class-diagram.pdf)
+
+#### Диаграмма компонентов
+![Диаграмма компонентов ChessOpenings](UMLpictures/components-diagram.pdf)
+
+#### Диаграмма развёртывания
+![Диаграмма развёртывания ChessOpenings](UMLpictures/deploy-diagram.pdf)
+
+</details>
+
 Идентификаторы уникальны в рамках документа. При уточнении формулировки ID сохраняется, если смысл требования не изменился. Удаление или замена требования фиксируется в истории изменений и матрице трассируемости.
